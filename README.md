@@ -4,7 +4,7 @@
 
 **Junior AI Developer & Full-Stack Web Engineer**
 
-<p>
+<p align="center">
   <a href="https://zaeem-dev-portfolio-ndyr.vercel.app/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
   </a>
@@ -17,8 +17,7 @@
 </p>
 
 <p>
-  I am a Software Developer and <strong>Junior AI Developer</strong> at <strong>Cognition Sync</strong>, building full-stack web applications with <strong>React.js, Next.js, TypeScript, and Tailwind CSS</strong>, backed by server-side architectures using <strong>NestJS, FastAPI, Prisma, and PostgreSQL</strong>.<br/><br/>
-  Alongside web engineering, I work on Retrieval-Augmented Generation (RAG) document intelligence systems, vector search pipelines with <strong>ChromaDB</strong> and <strong>FastEmbed</strong>, and supervised machine learning models in <strong>Python</strong>.
+  Software Developer and Junior AI Developer building scalable full-stack web applications with <strong>React.js, Next.js, TypeScript, and Tailwind CSS</strong>, backed by <strong>NestJS, FastAPI, Prisma, and PostgreSQL</strong>, alongside Python-based machine learning and Retrieval-Augmented Generation (RAG) pipelines.
 </p>
 
 </div>
@@ -45,17 +44,13 @@
 
 ### Tech Stack & Tools
 
-<div align="center">
-
 | Category | Technologies |
 | :--- | :--- |
 | **Frontend** | ![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Next.js](https://img.shields.io/badge/next.js-000000?style=for-the-badge&logo=next.js&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![MUI](https://img.shields.io/badge/Material%20UI-%230081CB.svg?style=for-the-badge&logo=mui&logoColor=white) ![Redux](https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white) |
 | **Backend** | ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) |
-| **AI & Data** | ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Scikit-Learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) |
-| **Database & ORM** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) |
-| **Tools & Cloud** | ![Git](https://img.shields.io/badge/git-%23F05032.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-%2346E3B7.svg?style=for-the-badge&logo=render&logoColor=white) |
-
-</div>
+| **AI & Data** | ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Scikit-Learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6446?style=for-the-badge&logo=databricks&logoColor=white) ![Gradio](https://img.shields.io/badge/Gradio-F97316?style=for-the-badge&logo=gradio&logoColor=white) |
+| **Database & ORM** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) |
+| **Tools & Cloud** | ![Git](https://img.shields.io/badge/git-%23F05032.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-%2346E3B7.svg?style=for-the-badge&logo=render&logoColor=white) |
 
 ---
 
@@ -63,13 +58,13 @@
 
 | Project | Description | Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **PulmoAI** | AI-powered pulmonary disease advisory and electronic health record platform with role-based portals for patients, doctors, and admins. | Next.js, React.js, TypeScript, Node.js, FastAPI, PostgreSQL | [Live](https://pulmo-ai-ochre.vercel.app/) · [Code](https://github.com/MuhammadZaeem500/pulmo-ai) |
-| **Cognitive Vault** | Multi-user RAG document intelligence assistant supporting PDF, DOCX, XLSX, CSV, and Markdown ingestion with isolated knowledge bases and similarity-scored citations. | Python, FastAPI, ChromaDB, FastEmbed, JWT, Docker | [Live](https://cognitive-vault.onrender.com/) · [Code](https://github.com/MuhammadZaeem500/cognitive-vault) |
-| **NYC Cab Service** | End-to-end data analysis and fare prediction pipeline built on 2.3M+ NYC Yellow Taxi trip records, serving a Linear Regression estimator (`R² 0.946`, `MAE $1.51`) via FastAPI. | Python, Pandas, NumPy, Scikit-learn, Matplotlib, FastAPI | [Live](https://nyc-yellow-taxi-data-analysis.onrender.com/) · [Code](https://github.com/MuhammadZaeem500/NYC-Yellow-Taxi-Data-Analysis) |
-| **LoanLens** | Loan approval prediction and risk scoring application trained on 4,269 applicant records using Logistic Regression (`92.62%` accuracy, `0.93` ROC-AUC) with a real-time Gradio interface. | Python, Pandas, NumPy, Scikit-learn, Seaborn, Gradio | [Live](https://loan-lens-vkb3.onrender.com/) · [Code](https://github.com/MuhammadZaeem500/loan-lens) |
-| **Ethan Suero** | Responsive web application structured with modular React components, Material-UI theming, and Framer Motion transitions. | React.js, TypeScript, MUI, Framer Motion | [Live](http://ethan-suero-chi.vercel.app/) · [Code](https://github.com/MuhammadZaeem500/ethan-suero) |
+| **PulmoAI** | AI-powered pulmonary disease advisory and electronic health record platform with role-based portals for patients, doctors, and admins. | Next.js, React.js, TypeScript, Node.js, FastAPI, PostgreSQL | <a href="https://pulmo-ai-ochre.vercel.app/">Live</a>&nbsp;·&nbsp;<a href="https://github.com/MuhammadZaeem500/pulmo-ai">Code</a> |
+| **Cognitive Vault** | Multi-user RAG document intelligence assistant supporting PDF, DOCX, XLSX, CSV, and Markdown ingestion with isolated knowledge bases and similarity-scored citations. | Python, FastAPI, ChromaDB, FastEmbed, JWT, Docker | <a href="https://cognitive-vault.onrender.com/">Live</a>&nbsp;·&nbsp;<a href="https://github.com/MuhammadZaeem500/cognitive-vault">Code</a> |
+| **NYC Cab Service** | End-to-end data analysis and fare prediction pipeline built on 2.3M+ NYC Yellow Taxi trip records, serving a Linear Regression estimator (`R² 0.946`, `MAE $1.51`) via FastAPI. | Python, Pandas, NumPy, Scikit-learn, Matplotlib, FastAPI | <a href="https://nyc-yellow-taxi-data-analysis.onrender.com/">Live</a>&nbsp;·&nbsp;<a href="https://github.com/MuhammadZaeem500/NYC-Yellow-Taxi-Data-Analysis">Code</a> |
+| **LoanLens** | Loan approval prediction and risk scoring application trained on 4,269 applicant records using Logistic Regression (`92.62%` accuracy, `0.93` ROC-AUC) with a real-time Gradio interface. | Python, Pandas, NumPy, Scikit-learn, Seaborn, Gradio | <a href="https://loan-lens-vkb3.onrender.com/">Live</a>&nbsp;·&nbsp;<a href="https://github.com/MuhammadZaeem500/loan-lens">Code</a> |
+| **Ethan Suero** | Responsive web application structured with modular React components, Material-UI theming, and Framer Motion transitions. | React.js, TypeScript, MUI, Framer Motion | <a href="http://ethan-suero-chi.vercel.app/">Live</a>&nbsp;·&nbsp;<a href="https://github.com/MuhammadZaeem500/ethan-suero">Code</a> |
 | **Horizon** | Multi-page residency and immigration guidance platform featuring structured pathway comparisons and mobile-first responsive layouts. | Next.js, TypeScript, Tailwind CSS, Framer Motion | — |
-| **BookShelf** | Letterboxd-inspired social book discovery and tracking platform with custom reading shelves, multi-mode search, ratings, reviews, and friend activity feeds. | Next.js, TypeScript, Tailwind CSS, NestJS, Prisma, PostgreSQL | [Live](https://www.booksshelf.me/) · [Code](https://github.com/MuhammadZaeem500/book-shelf) |
+| **BookShelf** | Letterboxd-inspired social book discovery and tracking platform with custom reading shelves, multi-mode search, ratings, reviews, and friend activity feeds. | Next.js, TypeScript, Tailwind CSS, NestJS, Prisma, PostgreSQL | <a href="https://www.booksshelf.me/">Live</a>&nbsp;·&nbsp;<a href="https://github.com/MuhammadZaeem500/book-shelf">Code</a> |
 
 ---
 
@@ -86,7 +81,5 @@
 ### Contribution Map
 
 <div align="center">
-
-<img src="./contrib-heatmap.svg?v=2" width="860" alt="GitHub Contribution Map" />
-
+  <img src="./contrib-heatmap.svg?v=2" width="860" alt="GitHub Contribution Heatmap" />
 </div>
