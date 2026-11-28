@@ -34,7 +34,7 @@
 - Worked on data preprocessing, exploratory analysis, feature engineering, and supervised model training with Scikit-learn, Pandas, and NumPy.
 - Deployed trained models through interactive web interfaces and APIs using Gradio and FastAPI.
 
-**Freelance Web & AI Developer — Fiverr** (`2025 – 2026`)
+**Freelance Web & AI Developer — Fiverr** (`June 2026 – Present`)
 - Built responsive React and Next.js web applications and custom document-QA RAG assistants for clients.
 
 **Frontend Intern — The Dev Corporate** (`Nov 2024 – May 2025`)
