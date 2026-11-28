@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Muhammad Zaeem – Full-Stack & AI/ML Developer</title>
-<meta name="description" content="Portfolio of Muhammad Zaeem, a Computer Science student building full-stack web apps and machine learning projects.">
+<meta name="description" content="Portfolio of Muhammad Zaeem, a Full-Stack and AI/ML Developer building scalable web apps, RAG pipelines, and machine learning systems.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo+Play:wght@200..1000&family=Montserrat+Alternates:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Rubik+Storm&display=swap" rel="stylesheet">
@@ -54,6 +54,15 @@ h2{font-family:var(--f-head);font-weight:800;font-size:clamp(1.9rem,4.2vw,2.9rem
 .facts li:first-child{border-top:0}
 .facts b{display:block;font-family:var(--f-head);font-weight:700;font-size:.9rem;opacity:.65}
 
+/* Experience */
+.exp-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem}
+.exp-card{background:var(--white);border:2px solid var(--ink);border-radius:22px;padding:1.5rem;box-shadow:5px 5px 0 var(--ink);display:flex;flex-direction:column;gap:.65rem}
+.exp-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:.5rem}
+.exp-card h3{font-family:var(--f-head);font-weight:800;font-size:1.2rem;margin:0}
+.exp-period{font-family:var(--f-head);font-weight:700;font-size:.82rem;background:var(--mint);border:2px solid var(--ink);border-radius:999px;padding:.15rem .75rem}
+.exp-company{font-family:var(--f-head);font-weight:700;font-size:.98rem;color:var(--blue);margin:0}
+.exp-card p{margin:0;font-size:.96rem}
+
 /* Stack */
 .stack-row{display:grid;grid-template-columns:200px 1fr;gap:1rem;padding:1.1rem 0;border-top:2px solid var(--ink)}
 .stack-row:last-child{border-bottom:2px solid var(--ink)}
@@ -64,20 +73,33 @@ h2{font-family:var(--f-head);font-weight:800;font-size:clamp(1.9rem,4.2vw,2.9rem
 /* Projects */
 .grid{display:grid;grid-template-columns:repeat(6,1fr);gap:1.1rem}
 .project{border:2px solid var(--ink);border-radius:22px;padding:clamp(1.4rem,3vw,2.2rem);display:flex;flex-direction:column;gap:.9rem}
-.project h3{font-family:var(--f-title);font-weight:800;font-size:clamp(1.6rem,3vw,2.2rem);line-height:1.1;margin:0}
+.project-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:.5rem 1rem}
+.project h3{font-family:var(--f-title);font-weight:800;font-size:clamp(1.5rem,2.8vw,2.1rem);line-height:1.1;margin:0}
+.project-links{display:flex;gap:.75rem;font-family:var(--f-head);font-weight:700;font-size:.9rem}
+.project-links a{text-decoration:underline;text-underline-offset:3px}
 .project p{margin:0}
 .project .stack{font-weight:700;font-size:.9rem;margin-top:auto;padding-top:1rem;border-top:2px solid currentColor}
 .p1{grid-column:span 4;background:var(--blue);color:var(--white);border-radius:34px}
 .p2{grid-column:span 2;background:var(--mint)}
 .p3{grid-column:span 3;background:var(--butter)}
 .p4{grid-column:span 3;background:var(--lilac)}
-.p1 h3{font-size:clamp(2.2rem,5vw,3.6rem)}
+.p5{grid-column:span 2;background:var(--white)}
+.p6{grid-column:span 2;background:var(--mint)}
+.p7{grid-column:span 2;background:var(--butter)}
+.p1 h3{font-size:clamp(2.2rem,5vw,3.4rem)}
 
 /* GitHub activity */
 .stats{display:grid;grid-template-columns:1fr;gap:1.1rem}
 .panel{background:var(--white);border:2px solid var(--ink);border-radius:22px;padding:1.25rem}
 .panel.center{display:flex;justify-content:center;overflow-x:auto}
 .panel img{height:auto}
+.gh-profile-row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1.25rem}
+.gh-handle{font-family:var(--f-head);font-weight:800;font-size:1.2rem;color:var(--blue)}
+.gh-bio{margin:.25rem 0 0;font-size:.95rem;max-width:52ch}
+.gh-kpis{display:flex;flex-wrap:wrap;gap:.75rem}
+.gh-kpi{background:var(--paper);border:2px solid var(--ink);border-radius:14px;padding:.55rem 1rem;text-align:center;min-width:105px}
+.gh-kpi span{display:block;font-family:var(--f-head);font-weight:800;font-size:1.35rem;line-height:1.1;color:var(--ink)}
+.gh-kpi b{font-family:var(--f-head);font-weight:600;font-size:.75rem;opacity:.75}
 .hm-head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 1.5rem;align-items:baseline;margin-bottom:1rem}
 .hm-head strong{font-family:var(--f-head);font-weight:800;font-size:1.25rem}
 .hm-head a{font-weight:600;font-size:.92rem}
@@ -95,12 +117,11 @@ h2{font-family:var(--f-head);font-weight:800;font-size:clamp(1.9rem,4.2vw,2.9rem
 .hm-legend{display:flex;align-items:center;gap:.35rem;justify-content:flex-end;font-size:.8rem;font-weight:600;margin-top:.8rem}
 .hm-legend .day{display:inline-block}
 
-/* Learning */
-.learn{display:grid;grid-template-columns:repeat(3,1fr);margin:0;padding:0;list-style:none;border:2px solid var(--ink);border-radius:22px;background:var(--white);overflow:hidden}
-.learn li{padding:1.6rem}
-.learn li+li{border-left:2px solid var(--ink)}
-.learn h3{font-family:var(--f-head);font-weight:700;font-size:1.15rem;margin:0 0 .5rem}
-.learn p{margin:0;font-size:.97rem}
+/* Future Interests */
+.learn{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;margin:0;padding:0;list-style:none}
+.learn li{padding:1.5rem;border:2px solid var(--ink);border-radius:22px;background:var(--white)}
+.learn h3{font-family:var(--f-head);font-weight:700;font-size:1.12rem;margin:0 0 .5rem}
+.learn p{margin:0;font-size:.95rem}
 
 /* Contact */
 .contact{background:var(--ink);color:var(--paper);border-top:0;border-radius:40px 40px 0 0;margin-top:2rem}
@@ -117,10 +138,10 @@ footer{background:var(--ink);color:var(--paper);padding:1.5rem 0 2rem;font-size:
 
 @media (max-width:820px){
   .split{grid-template-columns:1fr}
+  .exp-list{grid-template-columns:1fr}
   .stack-row{grid-template-columns:1fr;gap:.6rem}
-  .p1,.p2,.p3,.p4{grid-column:span 6}
+  .p1,.p2,.p3,.p4,.p5,.p6,.p7{grid-column:span 6}
   .learn{grid-template-columns:1fr}
-  .learn li+li{border-left:0;border-top:2px solid var(--ink)}
   .top nav{gap:1rem}
   .top nav a:nth-child(2){display:none}
 }
@@ -136,6 +157,7 @@ footer{background:var(--ink);color:var(--paper);padding:1.5rem 0 2rem;font-size:
     <a class="mark" href="#top" aria-label="Muhammad Zaeem, back to top">MZ</a>
     <nav aria-label="Main">
       <a href="#about">About</a>
+      <a href="#experience">Experience</a>
       <a href="#stack">Stack</a>
       <a href="#projects">Projects</a>
       <a href="#contact">Contact</a>
@@ -144,10 +166,10 @@ footer{background:var(--ink);color:var(--paper);padding:1.5rem 0 2rem;font-size:
 
   <main id="top">
     <div class="hero">
-      <p class="status">Final-year Computer Science student, Lahore</p>
+      <p class="status">Junior AI Developer · Full-Stack &amp; AI/ML Engineer</p>
       <h1>Muhammad Zaeem</h1>
-      <p class="role">I build full-stack web apps and machine learning tools.</p>
-      <p class="lede">React and Next.js on the front, NestJS and PostgreSQL behind it, and Python when the problem is about data.</p>
+      <p class="role">I build full-stack web apps, RAG systems, and machine learning tools.</p>
+      <p class="lede">React and Next.js on the front, NestJS, FastAPI, and PostgreSQL behind it, and Python with vector search when the problem is about data and AI.</p>
       <div class="actions">
         <a class="btn btn-main" href="#projects">See my projects</a>
         <a class="btn btn-alt" href="mailto:zaeemsheikh102@gmail.com">Email me</a>
@@ -158,15 +180,56 @@ footer{background:var(--ink);color:var(--paper);padding:1.5rem 0 2rem;font-size:
       <div class="split about">
         <div>
           <h2>About me</h2>
-          <p>I’m a Computer Science student who likes shipping things people can actually use. I build scalable web apps with <strong>React.js, Next.js, TypeScript and Tailwind CSS</strong>, backed by server-side architecture in <strong>NestJS, Prisma and PostgreSQL</strong>.</p>
-          <p>Outside the web, I use Python to build data-driven solutions and machine learning pipelines, from exploratory analysis to trained models.</p>
+          <p>I’m a Software Developer specializing in building scalable, responsive web applications with <strong>React.js, Next.js, TypeScript, and Tailwind CSS</strong>, backed by server-side architectures using <strong>NestJS, Prisma, FastAPI, and PostgreSQL</strong>.</p>
+          <p>Beyond web engineering, I use Python to build Retrieval-Augmented Generation (RAG) workflows, vector search pipelines, and supervised machine learning models.</p>
         </div>
         <ul class="facts">
-          <li><b>Focus</b>Full-stack development</li>
-          <li><b>Also into</b>AI/ML and data science</li>
-          <li><b>Studying</b>BSCS, final year</li>
-          <li><b>Based in</b>Lahore, Pakistan</li>
+          <li><b>Current Role</b>Junior AI Developer at Cognition Sync</li>
+          <li><b>Web Stack</b>Next.js, React, TypeScript, NestJS, PostgreSQL</li>
+          <li><b>AI &amp; ML</b>Python, FastAPI, ChromaDB, FastEmbed, Scikit-learn</li>
+          <li><b>Focus</b>Production full-stack &amp; applied AI systems</li>
         </ul>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <div class="exp-list">
+        <article class="exp-card">
+          <div class="exp-top">
+            <h3>Junior AI Developer</h3>
+            <span class="exp-period">Nov 2026 – Present</span>
+          </div>
+          <p class="exp-company">Cognition Sync</p>
+          <p>Building Retrieval-Augmented Generation (RAG) workflows, multi-format document ingestion pipelines, and AI-backed backend services with FastAPI, ChromaDB, FastEmbed, and Docker.</p>
+        </article>
+
+        <article class="exp-card">
+          <div class="exp-top">
+            <h3>AI &amp; Machine Learning Intern</h3>
+            <span class="exp-period">Aug 2026 – Sep 2026</span>
+          </div>
+          <p class="exp-company">Big Brains</p>
+          <p>Worked on data preprocessing, exploratory analysis, feature engineering, supervised model training with Scikit-learn, and interactive model serving with Gradio and FastAPI.</p>
+        </article>
+
+        <article class="exp-card">
+          <div class="exp-top">
+            <h3>Freelance Web &amp; AI Developer</h3>
+            <span class="exp-period">2025 – 2026</span>
+          </div>
+          <p class="exp-company">Fiverr</p>
+          <p>Delivered custom responsive web applications, frontend interfaces, and RAG document-QA assistants for clients from architecture through deployment.</p>
+        </article>
+
+        <article class="exp-card">
+          <div class="exp-top">
+            <h3>Frontend Intern</h3>
+            <span class="exp-period">Nov 2024 – May 2025</span>
+          </div>
+          <p class="exp-company">The Dev Corporate</p>
+          <p>Developed reusable React and Next.js components, integrated REST APIs, and refined responsive layouts across desktop and mobile viewports.</p>
+        </article>
       </div>
     </section>
 
@@ -174,10 +237,10 @@ footer{background:var(--ink);color:var(--paper);padding:1.5rem 0 2rem;font-size:
       <h2>Tech stack and tools</h2>
       <div>
         <div class="stack-row"><h3>Frontend</h3><ul class="chips"><li>React</li><li>Next.js</li><li>TypeScript</li><li>Tailwind CSS</li><li>Material UI</li><li>Redux</li></ul></div>
-        <div class="stack-row"><h3>Backend</h3><ul class="chips"><li>NestJS</li><li>Node.js</li><li>Express.js</li></ul></div>
-        <div class="stack-row"><h3>Database and ORM</h3><ul class="chips"><li>PostgreSQL</li><li>Prisma</li><li>MySQL</li><li>MongoDB</li></ul></div>
-        <div class="stack-row"><h3>Data and ML</h3><ul class="chips"><li>Python</li><li>Pandas</li><li>NumPy</li><li>Scikit-learn</li></ul></div>
-        <div class="stack-row"><h3>Tools</h3><ul class="chips"><li>Git</li><li>GitHub</li><li>VS Code</li><li>Postman</li><li>Figma</li><li>Render</li></ul></div>
+        <div class="stack-row"><h3>Backend</h3><ul class="chips"><li>NestJS</li><li>Node.js</li><li>Express.js</li><li>FastAPI</li></ul></div>
+        <div class="stack-row"><h3>Database and ORM</h3><ul class="chips"><li>PostgreSQL</li><li>Prisma</li><li>MySQL</li><li>MongoDB</li><li>SQLite</li></ul></div>
+        <div class="stack-row"><h3>AI, RAG and ML</h3><ul class="chips"><li>Python</li><li>ChromaDB</li><li>FastEmbed</li><li>Pandas</li><li>NumPy</li><li>Scikit-learn</li></ul></div>
+        <div class="stack-row"><h3>Tools and Cloud</h3><ul class="chips"><li>Git</li><li>GitHub</li><li>Docker</li><li>VS Code</li><li>Postman</li><li>Figma</li><li>Vercel</li><li>Render</li></ul></div>
       </div>
     </section>
 
@@ -185,28 +248,83 @@ footer{background:var(--ink);color:var(--paper);padding:1.5rem 0 2rem;font-size:
       <h2>Featured projects</h2>
       <div class="grid">
         <article class="project p1">
-          <h3>BookShelf</h3>
-          <p>A Letterboxd-inspired social platform where book lovers discover, track, rate and review what they read.</p>
-          <p>Full-stack architecture, secure authentication and a responsive custom UI.</p>
-          <p class="stack">Next.js, TypeScript, Tailwind, NestJS, Prisma, PostgreSQL</p>
+          <div class="project-head">
+            <h3>PulmoAI</h3>
+            <div class="project-links">
+              <a href="https://pulmo-ai-ochre.vercel.app/" target="_blank" rel="noopener">Live</a>
+              <a href="https://github.com/MuhammadZaeem500/pulmo-ai" target="_blank" rel="noopener">Code</a>
+            </div>
+          </div>
+          <p>AI-powered pulmonary disease advisory and electronic health record platform featuring role-based portals for patients, doctors, and admins, symptom triage, specialist workflows, and MCP integration.</p>
+          <p class="stack">Next.js, React, TypeScript, Node.js, NestJS, FastAPI, PostgreSQL</p>
         </article>
+
         <article class="project p2">
-          <h3>LoanLens</h3>
-          <p>Assesses loan risk, automates application processing and gives lenders predictive insights.</p>
-          <p>Machine learning models score creditworthiness, shown in a risk dashboard.</p>
-          <p class="stack">Python, Scikit-learn, Next.js, Tailwind, PostgreSQL</p>
+          <div class="project-head">
+            <h3>Cognitive Vault</h3>
+            <div class="project-links">
+              <a href="https://cognitive-vault.onrender.com/" target="_blank" rel="noopener">Live</a>
+              <a href="https://github.com/MuhammadZaeem500/cognitive-vault" target="_blank" rel="noopener">Code</a>
+            </div>
+          </div>
+          <p>Multi-user RAG document intelligence assistant supporting PDF, DOCX, XLSX, CSV, and Markdown ingestion with local embeddings and similarity-scored source citations.</p>
+          <p class="stack">Python, FastAPI, ChromaDB, FastEmbed, JWT, Docker</p>
         </article>
+
         <article class="project p3">
-          <h3>NYC Yellow Taxi Analysis</h3>
-          <p>An end-to-end data science pipeline over 2.3M+ trip records, uncovering mobility patterns, fare anomalies and rider behavior.</p>
-          <p>Thorough EDA, plus regression and classification models that predict trip outcomes.</p>
-          <p class="stack">Python, Pandas, NumPy, Matplotlib, Scikit-learn</p>
+          <div class="project-head">
+            <h3>LoanLens</h3>
+            <div class="project-links">
+              <a href="https://loan-lens-vkb3.onrender.com/" target="_blank" rel="noopener">Live</a>
+              <a href="https://github.com/MuhammadZaeem500/loan-lens" target="_blank" rel="noopener">Code</a>
+            </div>
+          </div>
+          <p>Loan approval prediction and risk scoring application trained on 4,269 applicant records with Logistic Regression (92.62% accuracy, 0.93 ROC-AUC) and real-time eligibility scoring.</p>
+          <p class="stack">Python, Scikit-learn, Pandas, Seaborn, Gradio</p>
         </article>
+
         <article class="project p4">
-          <h3>HRM System</h3>
-          <p>A full-stack Human Resource Management app that tracks the employee lifecycle with secure role-based access.</p>
-          <p>Smoother admin workflows and dependable state management.</p>
-          <p class="stack">Next.js, Redux Toolkit, NestJS, Prisma, PostgreSQL</p>
+          <div class="project-head">
+            <h3>NYC Cab Service</h3>
+            <div class="project-links">
+              <a href="https://nyc-yellow-taxi-data-analysis.onrender.com/" target="_blank" rel="noopener">Live</a>
+              <a href="https://github.com/MuhammadZaeem500/NYC-Yellow-Taxi-Data-Analysis" target="_blank" rel="noopener">Code</a>
+            </div>
+          </div>
+          <p>Large-scale data analysis and fare prediction system over ~2.3M NYC Yellow Taxi trip records with Linear Regression fare estimation (R² 0.946, MAE $1.51) served via FastAPI.</p>
+          <p class="stack">Python, Pandas, NumPy, Scikit-learn, FastAPI</p>
+        </article>
+
+        <article class="project p5">
+          <div class="project-head">
+            <h3>Ethan Suero</h3>
+            <div class="project-links">
+              <a href="http://ethan-suero-chi.vercel.app/" target="_blank" rel="noopener">Live</a>
+              <a href="https://github.com/MuhammadZaeem500/ethan-suero" target="_blank" rel="noopener">Code</a>
+            </div>
+          </div>
+          <p>Responsive web application featuring modular React components, MUI theming, and smooth Framer Motion interactions.</p>
+          <p class="stack">React.js, MUI, TypeScript, Framer Motion</p>
+        </article>
+
+        <article class="project p6">
+          <div class="project-head">
+            <h3>Horizon</h3>
+          </div>
+          <p>Responsive immigration and Saudi residency guidance platform presenting structured residency pathways and eligibility flows across mobile and desktop.</p>
+          <p class="stack">Next.js, Tailwind CSS, TypeScript, Framer Motion</p>
+        </article>
+
+        <article class="project p7">
+          <div class="project-head">
+            <h3>BookShelf</h3>
+            <div class="project-links">
+              <a href="https://www.booksshelf.me/" target="_blank" rel="noopener">Live</a>
+              <a href="https://github.com/MuhammadZaeem500/book-shelf" target="_blank" rel="noopener">Code</a>
+            </div>
+          </div>
+          <p>Letterboxd-inspired social platform for book discovery, reading shelves, ratings, reviews, and friend activity feeds.</p>
+          <p class="stack">Next.js, TypeScript, NestJS, Prisma, PostgreSQL</p>
         </article>
       </div>
     </section>
@@ -224,18 +342,30 @@ footer{background:var(--ink);color:var(--paper);padding:1.5rem 0 2rem;font-size:
             <img id="hm-fallback" src="contrib-heatmap.svg" alt="Contribution heatmap for the past year">
           </div>
         </div>
-        <div class="panel center">
-          <img src="https://githubcard.com/muhammadzaeem500.svg?d=-wfowt07Y22W" alt="GitHub stats card for muhammadzaeem500" loading="lazy">
+        <div class="panel" id="gh-stats-panel">
+          <div class="gh-profile-row">
+            <div>
+              <strong class="gh-handle">@MuhammadZaeem500</strong>
+              <p class="gh-bio" id="gh-bio">Full-Stack &amp; AI/ML Developer · Building web apps, RAG systems, and ML pipelines</p>
+            </div>
+            <div class="gh-kpis" id="gh-kpis">
+              <div class="gh-kpi"><span id="gh-repos">—</span><b>Public Repos</b></div>
+              <div class="gh-kpi"><span id="gh-followers">—</span><b>Followers</b></div>
+              <div class="gh-kpi"><span id="gh-following">—</span><b>Following</b></div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
     <section id="learning">
-      <h2>Currently learning</h2>
+      <h2>Future interests</h2>
       <ul class="learn">
-        <li><h3>AI agent orchestration</h3><p>Building autonomous workflows with LangChain and agent frameworks.</p></li>
-        <li><h3>Model Context Protocol</h3><p>Exploring context-sharing patterns for LLM applications.</p></li>
-        <li><h3>Cloud architecture</h3><p>Deploying microservices and containerizing workflows with Docker.</p></li>
+        <li><h3>Agentic AI &amp; Tool Use (MCP)</h3><p>Designing multi-step autonomous workflows and Model Context Protocol integrations that let LLMs interact safely with APIs, databases, and developer tools.</p></li>
+        <li><h3>Production RAG &amp; Retrieval Evaluation</h3><p>Advancing hybrid search, semantic reranking, chunking strategies, and citation faithfulness metrics for domain-specific knowledge bases.</p></li>
+        <li><h3>Local &amp; Efficient Model Inference</h3><p>Running quantized open-weight models and lightweight local embedding pipelines to reduce latency, cost, and external API dependencies.</p></li>
+        <li><h3>AI-Native Full-Stack Architecture</h3><p>Building event-driven backends with streaming responses, background job queues, and containerized services using FastAPI, NestJS, and Docker.</p></li>
+        <li><h3>Applied ML in Healthcare &amp; Finance</h3><p>Developing interpretable predictive models, risk-scoring pipelines, and decision-support tools backed by rigorous validation.</p></li>
       </ul>
     </section>
   </main>
@@ -331,6 +461,21 @@ footer{background:var(--ink);color:var(--paper);padding:1.5rem 0 2rem;font-size:
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(render)
     .catch(function () { /* keep the static SVG fallback */ });
+
+  fetch("https://api.github.com/users/" + USER)
+    .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(function (u) {
+      var reposEl = document.getElementById("gh-repos");
+      var follEl = document.getElementById("gh-followers");
+      var wingEl = document.getElementById("gh-following");
+      if (reposEl && typeof u.public_repos === "number") reposEl.textContent = u.public_repos;
+      if (follEl && typeof u.followers === "number") follEl.textContent = u.followers;
+      if (wingEl && typeof u.following === "number") wingEl.textContent = u.following;
+    })
+    .catch(function () {
+      var panel = document.getElementById("gh-stats-panel");
+      if (panel) panel.style.display = "none";
+    });
 })();
 </script>
 
