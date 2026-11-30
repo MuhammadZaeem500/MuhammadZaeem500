@@ -1,11 +1,11 @@
 {
   "username": "MuhammadZaeem500",
-  "generated_at": "2026-11-29T15:36:04.154879+00:00",
+  "generated_at": "2026-11-30T19:17:10.289636+00:00",
   "range": {
-    "from": "2025-11-29",
-    "to": "2026-11-29"
+    "from": "2025-11-30",
+    "to": "2026-11-30"
   },
-  "total_contributions": 565,
+  "total_contributions": 584,
   "weeks": [
     {
       "first_day": "2025-11-30",
@@ -318,8 +318,8 @@
         {
           "date": "2026-01-09",
           "count": 7,
-          "level": "SECOND_QUARTILE",
-          "color": "#40c463",
+          "level": "FIRST_QUARTILE",
+          "color": "#9be9a8",
           "weekday": 5
         },
         {
@@ -2018,15 +2018,15 @@
         {
           "date": "2026-08-17",
           "count": 7,
-          "level": "SECOND_QUARTILE",
-          "color": "#40c463",
+          "level": "FIRST_QUARTILE",
+          "color": "#9be9a8",
           "weekday": 1
         },
         {
           "date": "2026-08-18",
           "count": 6,
-          "level": "SECOND_QUARTILE",
-          "color": "#40c463",
+          "level": "FIRST_QUARTILE",
+          "color": "#9be9a8",
           "weekday": 2
         },
         {
@@ -2053,8 +2053,8 @@
         {
           "date": "2026-08-22",
           "count": 6,
-          "level": "SECOND_QUARTILE",
-          "color": "#40c463",
+          "level": "FIRST_QUARTILE",
+          "color": "#9be9a8",
           "weekday": 6
         }
       ]
@@ -2119,8 +2119,8 @@
         {
           "date": "2026-08-30",
           "count": 6,
-          "level": "SECOND_QUARTILE",
-          "color": "#40c463",
+          "level": "FIRST_QUARTILE",
+          "color": "#9be9a8",
           "weekday": 0
         },
         {
@@ -2140,8 +2140,8 @@
         {
           "date": "2026-09-02",
           "count": 6,
-          "level": "SECOND_QUARTILE",
-          "color": "#40c463",
+          "level": "FIRST_QUARTILE",
+          "color": "#9be9a8",
           "weekday": 3
         },
         {
@@ -2215,8 +2215,8 @@
         {
           "date": "2026-09-12",
           "count": 7,
-          "level": "SECOND_QUARTILE",
-          "color": "#40c463",
+          "level": "FIRST_QUARTILE",
+          "color": "#9be9a8",
           "weekday": 6
         }
       ]
@@ -2241,8 +2241,8 @@
         {
           "date": "2026-09-15",
           "count": 7,
-          "level": "SECOND_QUARTILE",
-          "color": "#40c463",
+          "level": "FIRST_QUARTILE",
+          "color": "#9be9a8",
           "weekday": 2
         },
         {
@@ -2255,8 +2255,8 @@
         {
           "date": "2026-09-17",
           "count": 18,
-          "level": "FOURTH_QUARTILE",
-          "color": "#216e39",
+          "level": "THIRD_QUARTILE",
+          "color": "#30a14e",
           "weekday": 4
         },
         {
@@ -2302,15 +2302,15 @@
         {
           "date": "2026-09-23",
           "count": 18,
-          "level": "FOURTH_QUARTILE",
-          "color": "#216e39",
+          "level": "THIRD_QUARTILE",
+          "color": "#30a14e",
           "weekday": 3
         },
         {
           "date": "2026-09-24",
           "count": 6,
-          "level": "SECOND_QUARTILE",
-          "color": "#40c463",
+          "level": "FIRST_QUARTILE",
+          "color": "#9be9a8",
           "weekday": 4
         },
         {
@@ -2511,8 +2511,8 @@
         {
           "date": "2026-10-20",
           "count": 12,
-          "level": "THIRD_QUARTILE",
-          "color": "#30a14e",
+          "level": "SECOND_QUARTILE",
+          "color": "#40c463",
           "weekday": 2
         },
         {
@@ -2626,29 +2626,29 @@
         {
           "date": "2026-11-04",
           "count": 6,
-          "level": "SECOND_QUARTILE",
-          "color": "#40c463",
+          "level": "FIRST_QUARTILE",
+          "color": "#9be9a8",
           "weekday": 3
         },
         {
           "date": "2026-11-05",
           "count": 6,
-          "level": "SECOND_QUARTILE",
-          "color": "#40c463",
+          "level": "FIRST_QUARTILE",
+          "color": "#9be9a8",
           "weekday": 4
         },
         {
           "date": "2026-11-06",
           "count": 7,
-          "level": "SECOND_QUARTILE",
-          "color": "#40c463",
+          "level": "FIRST_QUARTILE",
+          "color": "#9be9a8",
           "weekday": 5
         },
         {
           "date": "2026-11-07",
           "count": 6,
-          "level": "SECOND_QUARTILE",
-          "color": "#40c463",
+          "level": "FIRST_QUARTILE",
+          "color": "#9be9a8",
           "weekday": 6
         }
       ]
@@ -2694,15 +2694,15 @@
         {
           "date": "2026-11-13",
           "count": 19,
-          "level": "FOURTH_QUARTILE",
-          "color": "#216e39",
+          "level": "THIRD_QUARTILE",
+          "color": "#30a14e",
           "weekday": 5
         },
         {
           "date": "2026-11-14",
           "count": 7,
-          "level": "SECOND_QUARTILE",
-          "color": "#40c463",
+          "level": "FIRST_QUARTILE",
+          "color": "#9be9a8",
           "weekday": 6
         }
       ]
@@ -2781,8 +2781,8 @@
         {
           "date": "2026-11-24",
           "count": 7,
-          "level": "SECOND_QUARTILE",
-          "color": "#40c463",
+          "level": "FIRST_QUARTILE",
+          "color": "#9be9a8",
           "weekday": 2
         },
         {
@@ -2820,10 +2820,17 @@
       "days": [
         {
           "date": "2026-11-29",
-          "count": 23,
+          "count": 29,
           "level": "FOURTH_QUARTILE",
           "color": "#216e39",
           "weekday": 0
+        },
+        {
+          "date": "2026-11-30",
+          "count": 13,
+          "level": "SECOND_QUARTILE",
+          "color": "#40c463",
+          "weekday": 1
         }
       ]
     }
@@ -3112,8 +3119,8 @@
     {
       "date": "2026-01-09",
       "count": 7,
-      "level": "SECOND_QUARTILE",
-      "color": "#40c463",
+      "level": "FIRST_QUARTILE",
+      "color": "#9be9a8",
       "weekday": 5
     },
     {
@@ -4652,15 +4659,15 @@
     {
       "date": "2026-08-17",
       "count": 7,
-      "level": "SECOND_QUARTILE",
-      "color": "#40c463",
+      "level": "FIRST_QUARTILE",
+      "color": "#9be9a8",
       "weekday": 1
     },
     {
       "date": "2026-08-18",
       "count": 6,
-      "level": "SECOND_QUARTILE",
-      "color": "#40c463",
+      "level": "FIRST_QUARTILE",
+      "color": "#9be9a8",
       "weekday": 2
     },
     {
@@ -4687,8 +4694,8 @@
     {
       "date": "2026-08-22",
       "count": 6,
-      "level": "SECOND_QUARTILE",
-      "color": "#40c463",
+      "level": "FIRST_QUARTILE",
+      "color": "#9be9a8",
       "weekday": 6
     },
     {
@@ -4743,8 +4750,8 @@
     {
       "date": "2026-08-30",
       "count": 6,
-      "level": "SECOND_QUARTILE",
-      "color": "#40c463",
+      "level": "FIRST_QUARTILE",
+      "color": "#9be9a8",
       "weekday": 0
     },
     {
@@ -4764,8 +4771,8 @@
     {
       "date": "2026-09-02",
       "count": 6,
-      "level": "SECOND_QUARTILE",
-      "color": "#40c463",
+      "level": "FIRST_QUARTILE",
+      "color": "#9be9a8",
       "weekday": 3
     },
     {
@@ -4834,8 +4841,8 @@
     {
       "date": "2026-09-12",
       "count": 7,
-      "level": "SECOND_QUARTILE",
-      "color": "#40c463",
+      "level": "FIRST_QUARTILE",
+      "color": "#9be9a8",
       "weekday": 6
     },
     {
@@ -4855,8 +4862,8 @@
     {
       "date": "2026-09-15",
       "count": 7,
-      "level": "SECOND_QUARTILE",
-      "color": "#40c463",
+      "level": "FIRST_QUARTILE",
+      "color": "#9be9a8",
       "weekday": 2
     },
     {
@@ -4869,8 +4876,8 @@
     {
       "date": "2026-09-17",
       "count": 18,
-      "level": "FOURTH_QUARTILE",
-      "color": "#216e39",
+      "level": "THIRD_QUARTILE",
+      "color": "#30a14e",
       "weekday": 4
     },
     {
@@ -4911,15 +4918,15 @@
     {
       "date": "2026-09-23",
       "count": 18,
-      "level": "FOURTH_QUARTILE",
-      "color": "#216e39",
+      "level": "THIRD_QUARTILE",
+      "color": "#30a14e",
       "weekday": 3
     },
     {
       "date": "2026-09-24",
       "count": 6,
-      "level": "SECOND_QUARTILE",
-      "color": "#40c463",
+      "level": "FIRST_QUARTILE",
+      "color": "#9be9a8",
       "weekday": 4
     },
     {
@@ -5100,8 +5107,8 @@
     {
       "date": "2026-10-20",
       "count": 12,
-      "level": "THIRD_QUARTILE",
-      "color": "#30a14e",
+      "level": "SECOND_QUARTILE",
+      "color": "#40c463",
       "weekday": 2
     },
     {
@@ -5205,29 +5212,29 @@
     {
       "date": "2026-11-04",
       "count": 6,
-      "level": "SECOND_QUARTILE",
-      "color": "#40c463",
+      "level": "FIRST_QUARTILE",
+      "color": "#9be9a8",
       "weekday": 3
     },
     {
       "date": "2026-11-05",
       "count": 6,
-      "level": "SECOND_QUARTILE",
-      "color": "#40c463",
+      "level": "FIRST_QUARTILE",
+      "color": "#9be9a8",
       "weekday": 4
     },
     {
       "date": "2026-11-06",
       "count": 7,
-      "level": "SECOND_QUARTILE",
-      "color": "#40c463",
+      "level": "FIRST_QUARTILE",
+      "color": "#9be9a8",
       "weekday": 5
     },
     {
       "date": "2026-11-07",
       "count": 6,
-      "level": "SECOND_QUARTILE",
-      "color": "#40c463",
+      "level": "FIRST_QUARTILE",
+      "color": "#9be9a8",
       "weekday": 6
     },
     {
@@ -5268,15 +5275,15 @@
     {
       "date": "2026-11-13",
       "count": 19,
-      "level": "FOURTH_QUARTILE",
-      "color": "#216e39",
+      "level": "THIRD_QUARTILE",
+      "color": "#30a14e",
       "weekday": 5
     },
     {
       "date": "2026-11-14",
       "count": 7,
-      "level": "SECOND_QUARTILE",
-      "color": "#40c463",
+      "level": "FIRST_QUARTILE",
+      "color": "#9be9a8",
       "weekday": 6
     },
     {
@@ -5345,8 +5352,8 @@
     {
       "date": "2026-11-24",
       "count": 7,
-      "level": "SECOND_QUARTILE",
-      "color": "#40c463",
+      "level": "FIRST_QUARTILE",
+      "color": "#9be9a8",
       "weekday": 2
     },
     {
@@ -5379,10 +5386,17 @@
     },
     {
       "date": "2026-11-29",
-      "count": 23,
+      "count": 29,
       "level": "FOURTH_QUARTILE",
       "color": "#216e39",
       "weekday": 0
+    },
+    {
+      "date": "2026-11-30",
+      "count": 13,
+      "level": "SECOND_QUARTILE",
+      "color": "#40c463",
+      "weekday": 1
     }
   ]
 }
