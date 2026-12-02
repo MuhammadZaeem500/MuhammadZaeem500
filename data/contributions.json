@@ -1,29 +1,15 @@
 {
   "username": "MuhammadZaeem500",
-  "generated_at": "2026-11-30T19:17:10.289636+00:00",
+  "generated_at": "2026-12-02T02:35:57.907484+00:00",
   "range": {
-    "from": "2025-11-30",
-    "to": "2026-11-30"
+    "from": "2025-12-02",
+    "to": "2026-12-02"
   },
-  "total_contributions": 584,
+  "total_contributions": 600,
   "weeks": [
     {
-      "first_day": "2025-11-30",
+      "first_day": "2025-12-02",
       "days": [
-        {
-          "date": "2025-11-30",
-          "count": 0,
-          "level": "NONE",
-          "color": "#ebedf0",
-          "weekday": 0
-        },
-        {
-          "date": "2025-12-01",
-          "count": 0,
-          "level": "NONE",
-          "color": "#ebedf0",
-          "weekday": 1
-        },
         {
           "date": "2025-12-02",
           "count": 0,
@@ -2831,25 +2817,25 @@
           "level": "SECOND_QUARTILE",
           "color": "#40c463",
           "weekday": 1
+        },
+        {
+          "date": "2026-12-01",
+          "count": 4,
+          "level": "FIRST_QUARTILE",
+          "color": "#9be9a8",
+          "weekday": 2
+        },
+        {
+          "date": "2026-12-02",
+          "count": 12,
+          "level": "SECOND_QUARTILE",
+          "color": "#40c463",
+          "weekday": 3
         }
       ]
     }
   ],
   "days": [
-    {
-      "date": "2025-11-30",
-      "count": 0,
-      "level": "NONE",
-      "color": "#ebedf0",
-      "weekday": 0
-    },
-    {
-      "date": "2025-12-01",
-      "count": 0,
-      "level": "NONE",
-      "color": "#ebedf0",
-      "weekday": 1
-    },
     {
       "date": "2025-12-02",
       "count": 0,
@@ -5397,6 +5383,20 @@
       "level": "SECOND_QUARTILE",
       "color": "#40c463",
       "weekday": 1
+    },
+    {
+      "date": "2026-12-01",
+      "count": 4,
+      "level": "FIRST_QUARTILE",
+      "color": "#9be9a8",
+      "weekday": 2
+    },
+    {
+      "date": "2026-12-02",
+      "count": 12,
+      "level": "SECOND_QUARTILE",
+      "color": "#40c463",
+      "weekday": 3
     }
   ]
 }
