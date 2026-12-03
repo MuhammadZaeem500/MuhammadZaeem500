@@ -1,7 +1,7 @@
 ## Profile
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/hero?username=muhammadzaeem500&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F188207954%3Fv%3D4" alt="muhammadzaeem500 hero visual" />
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=muhammadzaeem500"><img src="https://www.gitskins.com/api/section/hero?username=muhammadzaeem500&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F188207954%3Fv%3D4" alt="muhammadzaeem500 hero visual" /></a>
 </p>
 
 <div align="center">
@@ -228,5 +228,7 @@ I’m a passionate Web Developer who creates fast, responsive, and modern websit
 ### Contribution Map
 
 <div align="center">
-  <img src="./contrib-heatmap.svg?v=2" width="860" alt="GitHub Contribution Heatmap" />
+  <img src="https://raw.githubusercontent.com/MuhammadZaeem500/MuhammadZaeem500/HEAD/contrib-heatmap.svg?v=2" width="860" alt="GitHub Contribution Heatmap" />
 </div>
+
+<p align="center"><sub>Muhammad Zaeem · <a href="https://www.gitskins.com/readme-generator?template=community-cyber-neon-developer-portfolio-09ab">Cyber-Neon Developer Portfolio</a> template by <a href="https://www.gitskins.com/creators/MuhammadZaeem500">@MuhammadZaeem500</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=muhammadzaeem500">GitSkins</a></sub></p>
