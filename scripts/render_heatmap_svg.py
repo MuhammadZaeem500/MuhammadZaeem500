@@ -1,9 +1,7 @@
-
-import json
+import calendar
 import html
-import os
+import json
 from pathlib import Path
-
 
 JSON_PATH = Path("data/contributions.json")
 OUTPUT_PATH = Path("contrib-heatmap.svg")
@@ -16,6 +14,12 @@ LEFT_MARGIN = 40
 TOP_MARGIN = 32
 BOTTOM_MARGIN = 12
 
+BG_COLOR = "#ffffff"
+BORDER_COLOR = "#d0d7de"
+HEADER_COLOR = "#1f2328"
+LABEL_COLOR = "#57606a"
+EMPTY_CELL_COLOR = "#ebedf0"
+
 WEEKDAY_LABELS = {
     1: "Mon",
     3: "Wed",
@@ -23,12 +27,19 @@ WEEKDAY_LABELS = {
 }
 
 
-def render_heatmap():
+def is_valid_hex_color(value: object) -> bool:
+    return (
+        isinstance(value, str)
+        and len(value) == 7
+        and value.startswith("#")
+        and all(char in "0123456789abcdefABCDEF" for char in value[1:])
+    )
 
+
+def render_heatmap() -> None:
     if not JSON_PATH.exists():
         raise FileNotFoundError(
-            "Contributions JSON not found. "
-            "Run fetch_contributions.py first."
+            "Contributions JSON not found. Run fetch_contributions.py first."
         )
 
     with JSON_PATH.open("r", encoding="utf-8") as file:
@@ -40,17 +51,8 @@ def render_heatmap():
     if not weeks:
         raise ValueError("No contribution weeks found.")
 
-    width = (
-        LEFT_MARGIN
-        + len(weeks) * STEP
-        + CELL_GAP
-    )
-
-    height = (
-        TOP_MARGIN
-        + 7 * STEP
-        + BOTTOM_MARGIN
-    )
+    width = LEFT_MARGIN + len(weeks) * STEP + CELL_GAP
+    height = TOP_MARGIN + 7 * STEP + BOTTOM_MARGIN
 
     svg = []
 
@@ -62,9 +64,9 @@ def render_heatmap():
         f'aria-label="GitHub contribution heatmap">'
     )
 
-    svg.append("""
+    svg.append(f"""
     <style>
-        text {
+        text {{
             font-family:
                 -apple-system,
                 BlinkMacSystemFont,
@@ -72,115 +74,91 @@ def render_heatmap():
                 Helvetica,
                 Arial,
                 sans-serif;
-        }
+        }}
 
-        .header {
-            fill: #c9d1d9;
+        .header {{
+            fill: {HEADER_COLOR};
             font-size: 13px;
             font-weight: 600;
-        }
+        }}
 
-        .month {
-            fill: #8b949e;
+        .month {{
+            fill: {LABEL_COLOR};
             font-size: 10px;
-        }
+        }}
 
-        .weekday {
-            fill: #8b949e;
+        .weekday {{
+            fill: {LABEL_COLOR};
             font-size: 9px;
-        }
+        }}
 
-        .cell {
+        .cell {{
             rx: 2;
             ry: 2;
-        }
+        }}
     </style>
     """)
 
     svg.append(
         f'<rect width="{width}" height="{height}" '
-        f'rx="6" fill="#0d1117"/>'
+        f'rx="6" fill="{BG_COLOR}" stroke="{BORDER_COLOR}" stroke-width="1"/>'
     )
 
     # Header
     svg.append(
         f'<text x="{LEFT_MARGIN}" y="17" '
         f'class="header">'
-        f'{total} contributions in the last year'
+        f'{html.escape(str(total))} contributions in the last year'
         f'</text>'
     )
 
     # Month labels
     for week_index, week in enumerate(weeks):
-
         month_start = None
 
-        for day in week["days"]:
-            if day["date"].endswith("-01"):
+        for day in week.get("days", []):
+            if str(day.get("date", "")).endswith("-01"):
                 month_start = day
                 break
 
         if month_start:
-            month_name = month_start["date"][5:7]
-
-            import calendar
-
-            month_text = calendar.month_abbr[
-                int(month_name)
-            ]
-
+            month_num = int(month_start["date"][5:7])
+            month_text = calendar.month_abbr[month_num]
             x = LEFT_MARGIN + week_index * STEP
 
             svg.append(
                 f'<text x="{x}" y="29" '
                 f'class="month">'
-                f'{month_text}'
+                f'{html.escape(month_text)}'
                 f'</text>'
             )
 
     # Weekday labels
     for weekday, label in WEEKDAY_LABELS.items():
-
         y = TOP_MARGIN + weekday * STEP + 8
 
         svg.append(
             f'<text x="0" y="{y}" '
             f'class="weekday">'
-            f'{label}'
+            f'{html.escape(label)}'
             f'</text>'
         )
 
     # Contribution squares
     for week_index, week in enumerate(weeks):
-
         x = LEFT_MARGIN + week_index * STEP
 
-        for day in week["days"]:
-
+        for day in week.get("days", []):
             weekday = int(day["weekday"])
-
             y = TOP_MARGIN + weekday * STEP
-
-            color = day["color"]
-
-            # Basic validation before adding the API color to SVG.
-            if not (
-                isinstance(color, str)
-                and len(color) == 7
-                and color.startswith("#")
-                and all(
-                    char in "0123456789abcdefABCDEF"
-                    for char in color[1:]
-                )
-            ):
-                color = "#161b22"
-
             count = int(day["count"])
-            date = html.escape(day["date"])
+            color = day.get("color")
 
-            tooltip = (
-                f"{count} contributions on {date}"
-            )
+            if count == 0 or not is_valid_hex_color(color):
+                color = EMPTY_CELL_COLOR
+
+            date = html.escape(str(day["date"]))
+            tooltip = f"{count} contributions on {date}"
 
             svg.append(
                 f'<rect '
@@ -196,10 +174,7 @@ def render_heatmap():
 
     svg.append("</svg>")
 
-    OUTPUT_PATH.write_text(
-        "\n".join(svg),
-        encoding="utf-8",
-    )
+    OUTPUT_PATH.write_text("\n".join(svg), encoding="utf-8")
 
     print("----------------------------------")
     print("Heatmap generated successfully!")
