@@ -10,16 +10,18 @@ CELL_SIZE = 11
 CELL_GAP = 4
 STEP = CELL_SIZE + CELL_GAP
 
-LEFT_MARGIN = 44
-RIGHT_MARGIN = 16
-TOP_MARGIN = 34
-BOTTOM_MARGIN = 14
+LEFT_MARGIN = 46
+RIGHT_MARGIN = 28
+TOP_MARGIN = 36
+BOTTOM_MARGIN = 16
 
 BG_COLOR = "#ffffff"
 BORDER_COLOR = "#d0d7de"
 HEADER_COLOR = "#1f2328"
 LABEL_COLOR = "#57606a"
 EMPTY_CELL_COLOR = "#ebedf0"
+
+FONT_FAMILY = "-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
 
 WEEKDAY_LABELS = {
     1: "Mon",
@@ -61,45 +63,9 @@ def render_heatmap() -> None:
         f'<svg xmlns="http://www.w3.org/2000/svg" '
         f'viewBox="0 0 {width} {height}" '
         f'width="{width}" height="{height}" '
-        f'style="max-width: 100%; height: auto;" '
         f'role="img" '
         f'aria-label="GitHub contribution heatmap">'
     )
-
-    svg.append(f"""
-    <style>
-        text {{
-            font-family:
-                -apple-system,
-                BlinkMacSystemFont,
-                "Segoe UI",
-                Helvetica,
-                Arial,
-                sans-serif;
-        }}
-
-        .header {{
-            fill: {HEADER_COLOR};
-            font-size: 13px;
-            font-weight: 600;
-        }}
-
-        .month {{
-            fill: {LABEL_COLOR};
-            font-size: 10px;
-        }}
-
-        .weekday {{
-            fill: {LABEL_COLOR};
-            font-size: 9px;
-        }}
-
-        .cell {{
-            rx: 2;
-            ry: 2;
-        }}
-    </style>
-    """)
 
     svg.append(
         f'<rect x="0.5" y="0.5" width="{width - 1}" height="{height - 1}" '
@@ -108,8 +74,10 @@ def render_heatmap() -> None:
 
     # Header
     svg.append(
-        f'<text x="{LEFT_MARGIN}" y="20" '
-        f'class="header">'
+        f'<text x="{LEFT_MARGIN}" y="21" '
+        f'fill="{HEADER_COLOR}" '
+        f'font-family="{FONT_FAMILY}" '
+        f'font-size="13" font-weight="600">'
         f'{html.escape(str(total))} contributions in the last year'
         f'</text>'
     )
@@ -129,19 +97,23 @@ def render_heatmap() -> None:
             x = LEFT_MARGIN + week_index * STEP
 
             svg.append(
-                f'<text x="{x}" y="30" '
-                f'class="month">'
+                f'<text x="{x}" y="31" '
+                f'fill="{LABEL_COLOR}" '
+                f'font-family="{FONT_FAMILY}" '
+                f'font-size="10">'
                 f'{html.escape(month_text)}'
                 f'</text>'
             )
 
     # Weekday labels
     for weekday, label in WEEKDAY_LABELS.items():
-        y = TOP_MARGIN + weekday * STEP + 8
+        y = TOP_MARGIN + weekday * STEP + 9
 
         svg.append(
-            f'<text x="10" y="{y}" '
-            f'class="weekday">'
+            f'<text x="12" y="{y}" '
+            f'fill="{LABEL_COLOR}" '
+            f'font-family="{FONT_FAMILY}" '
+            f'font-size="10">'
             f'{html.escape(label)}'
             f'</text>'
         )
@@ -168,7 +140,7 @@ def render_heatmap() -> None:
                 f'y="{y}" '
                 f'width="{CELL_SIZE}" '
                 f'height="{CELL_SIZE}" '
-                f'class="cell" '
+                f'rx="2" ry="2" '
                 f'fill="{color}">'
                 f'<title>{html.escape(tooltip)}</title>'
                 f'</rect>'
