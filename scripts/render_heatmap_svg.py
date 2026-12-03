@@ -10,9 +10,10 @@ CELL_SIZE = 11
 CELL_GAP = 4
 STEP = CELL_SIZE + CELL_GAP
 
-LEFT_MARGIN = 40
-TOP_MARGIN = 32
-BOTTOM_MARGIN = 12
+LEFT_MARGIN = 44
+RIGHT_MARGIN = 16
+TOP_MARGIN = 34
+BOTTOM_MARGIN = 14
 
 BG_COLOR = "#ffffff"
 BORDER_COLOR = "#d0d7de"
@@ -51,15 +52,16 @@ def render_heatmap() -> None:
     if not weeks:
         raise ValueError("No contribution weeks found.")
 
-    width = LEFT_MARGIN + len(weeks) * STEP + CELL_GAP
-    height = TOP_MARGIN + 7 * STEP + BOTTOM_MARGIN
+    width = LEFT_MARGIN + len(weeks) * STEP - CELL_GAP + RIGHT_MARGIN
+    height = TOP_MARGIN + 7 * STEP - CELL_GAP + BOTTOM_MARGIN
 
     svg = []
 
     svg.append(
         f'<svg xmlns="http://www.w3.org/2000/svg" '
         f'viewBox="0 0 {width} {height}" '
-        f'width="100%" height="auto" '
+        f'width="{width}" height="{height}" '
+        f'style="max-width: 100%; height: auto;" '
         f'role="img" '
         f'aria-label="GitHub contribution heatmap">'
     )
@@ -100,13 +102,13 @@ def render_heatmap() -> None:
     """)
 
     svg.append(
-        f'<rect width="{width}" height="{height}" '
-        f'rx="6" fill="{BG_COLOR}" stroke="{BORDER_COLOR}" stroke-width="1"/>'
+        f'<rect x="0.5" y="0.5" width="{width - 1}" height="{height - 1}" '
+        f'rx="8" fill="{BG_COLOR}" stroke="{BORDER_COLOR}" stroke-width="1"/>'
     )
 
     # Header
     svg.append(
-        f'<text x="{LEFT_MARGIN}" y="17" '
+        f'<text x="{LEFT_MARGIN}" y="20" '
         f'class="header">'
         f'{html.escape(str(total))} contributions in the last year'
         f'</text>'
@@ -127,7 +129,7 @@ def render_heatmap() -> None:
             x = LEFT_MARGIN + week_index * STEP
 
             svg.append(
-                f'<text x="{x}" y="29" '
+                f'<text x="{x}" y="30" '
                 f'class="month">'
                 f'{html.escape(month_text)}'
                 f'</text>'
@@ -138,7 +140,7 @@ def render_heatmap() -> None:
         y = TOP_MARGIN + weekday * STEP + 8
 
         svg.append(
-            f'<text x="0" y="{y}" '
+            f'<text x="10" y="{y}" '
             f'class="weekday">'
             f'{html.escape(label)}'
             f'</text>'
