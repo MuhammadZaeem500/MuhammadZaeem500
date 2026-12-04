@@ -12,7 +12,7 @@ STEP = CELL_SIZE + CELL_GAP
 
 LEFT_MARGIN = 46
 RIGHT_MARGIN = 28
-TOP_MARGIN = 36
+TOP_MARGIN = 44
 BOTTOM_MARGIN = 16
 
 BG_COLOR = "#ffffff"
@@ -74,7 +74,7 @@ def render_heatmap() -> None:
 
     # Header
     svg.append(
-        f'<text x="{LEFT_MARGIN}" y="21" '
+        f'<text x="{LEFT_MARGIN}" y="22" '
         f'fill="{HEADER_COLOR}" '
         f'font-family="{FONT_FAMILY}" '
         f'font-size="13" font-weight="600">'
@@ -97,7 +97,7 @@ def render_heatmap() -> None:
             x = LEFT_MARGIN + week_index * STEP
 
             svg.append(
-                f'<text x="{x}" y="31" '
+                f'<text x="{x}" y="38" '
                 f'fill="{LABEL_COLOR}" '
                 f'font-family="{FONT_FAMILY}" '
                 f'font-size="10">'
