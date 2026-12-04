@@ -224,5 +224,5 @@ I’m a passionate Web Developer who creates fast, responsive, and modern websit
 ### Contribution Map
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/MuhammadZaeem500/MuhammadZaeem500/HEAD/contrib-heatmap.svg?v=9" alt="GitHub Contribution Heatmap" />
+  <img src="https://raw.githubusercontent.com/MuhammadZaeem500/MuhammadZaeem500/HEAD/contrib-heatmap.svg?v=11" width="100%" alt="GitHub Contribution Heatmap" />
 </p>
