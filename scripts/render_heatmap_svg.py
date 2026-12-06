@@ -7,20 +7,67 @@ from pathlib import Path
 JSON_PATH = Path("data/contributions.json")
 OUTPUT_PATH = Path("contrib-heatmap.svg")
 
-CELL_SIZE = 11
-CELL_GAP = 4
+CELL_SIZE = 10
+CELL_GAP = 3
 STEP = CELL_SIZE + CELL_GAP
 
-HEADER_X = 14
-LEFT_MARGIN = 42
-TOP_MARGIN = 58
-BOTTOM_MARGIN = 16
+CARD_TOP = 28
+CARD_PADDING_X = 20
+CARD_PADDING_TOP = 16
+CARD_PADDING_BOTTOM = 14
+
+WEEKDAY_COL_WIDTH = 32
+MONTH_ROW_HEIGHT = 18
+FOOTER_HEIGHT = 24
+
+GRID_LEFT = CARD_PADDING_X + WEEKDAY_COL_WIDTH
+GRID_TOP = CARD_TOP + CARD_PADDING_TOP + MONTH_ROW_HEIGHT
 
 WEEKDAY_LABELS = {
     1: "Mon",
     3: "Wed",
     5: "Fri",
 }
+
+GITHUB_LIGHT_COLORS = [
+    "#EBEDF0",
+    "#9BE9A8",
+    "#40C463",
+    "#30A14E",
+    "#216E39",
+]
+
+DARK_TO_LIGHT_MAP = {
+    "#161B22": "#EBEDF0",
+    "#0E4429": "#9BE9A8",
+    "#006D32": "#40C463",
+    "#26A641": "#30A14E",
+    "#39D353": "#216E39",
+}
+
+
+def resolve_light_color(day):
+    raw_color = str(day.get("color", "")).upper()
+    if raw_color in DARK_TO_LIGHT_MAP:
+        return DARK_TO_LIGHT_MAP[raw_color]
+
+    if (
+        len(raw_color) == 7
+        and raw_color.startswith("#")
+        and all(c in "0123456789ABCDEF" for c in raw_color[1:])
+    ):
+        return raw_color
+
+    count = int(day.get("count", 0))
+    if count <= 0:
+        return GITHUB_LIGHT_COLORS[0]
+    if count <= 3:
+        return GITHUB_LIGHT_COLORS[1]
+    if count <= 6:
+        return GITHUB_LIGHT_COLORS[2]
+    if count <= 9:
+        return GITHUB_LIGHT_COLORS[3]
+    return GITHUB_LIGHT_COLORS[4]
 
 
 def render_heatmap():
@@ -40,26 +87,33 @@ def render_heatmap():
     if not weeks:
         raise ValueError("No contribution weeks found.")
 
-    width = (
-        LEFT_MARGIN
-        + len(weeks) * STEP
-        + CELL_GAP
+    grid_width = len(weeks) * STEP - CELL_GAP
+    grid_height = 7 * STEP - CELL_GAP
+
+    card_width = (
+        WEEKDAY_COL_WIDTH
+        + grid_width
+        + CARD_PADDING_X * 2
+    )
+    card_height = (
+        CARD_PADDING_TOP
+        + MONTH_ROW_HEIGHT
+        + grid_height
+        + FOOTER_HEIGHT
+        + CARD_PADDING_BOTTOM
     )
 
-    height = (
-        TOP_MARGIN
-        + 7 * STEP
-        + BOTTOM_MARGIN
-    )
+    total_width = card_width
+    total_height = CARD_TOP + card_height
 
     svg = []
 
     svg.append(
         f'<svg xmlns="http://www.w3.org/2000/svg" '
-        f'viewBox="0 0 {width} {height}" '
+        f'viewBox="0 0 {total_width} {total_height}" '
         f'width="100%" height="auto" '
         f'role="img" '
-        f'aria-label="GitHub contribution heatmap">'
+        f'aria-label="GitHub contribution graph">'
     )
 
     svg.append("""
@@ -69,136 +123,136 @@ def render_heatmap():
                 -apple-system,
                 BlinkMacSystemFont,
                 "Segoe UI",
+                "Noto Sans",
                 Helvetica,
                 Arial,
                 sans-serif;
         }
 
         .header {
-            fill: #090B10;
-            font-size: 13px;
-            font-weight: 600;
+            fill: #1F2328;
+            font-size: 16px;
+            font-weight: 400;
         }
 
-        .month {
-            fill: #475569;
-            font-size: 10px;
+        .label {
+            fill: #1F2328;
+            font-size: 12px;
+            font-weight: 400;
         }
 
-        .weekday {
-            fill: #475569;
-            font-size: 9px;
+        .footer-text {
+            fill: #656D76;
+            font-size: 12px;
+            font-weight: 400;
         }
 
         .cell {
             rx: 2;
             ry: 2;
+            stroke: rgba(27, 31, 36, 0.06);
+            stroke-width: 1;
+            shape-rendering: geometricPrecision;
         }
     </style>
     """)
 
-    # White background with subtle border
+    # Outer header above card
     svg.append(
-        f'<rect x="0.5" y="0.5" '
-        f'width="{width - 1}" height="{height - 1}" '
-        f'rx="6" fill="#FFFFFF" stroke="#E2E8F0"/>'
-    )
-
-    # Header aligned to the left
-    svg.append(
-        f'<text x="{HEADER_X}" y="22" '
-        f'class="header">'
+        f'<text x="0" y="18" class="header">'
         f'{total} contributions in the last year'
         f'</text>'
     )
 
-    # Month labels with extra gap below header
+    # White rounded card border
+    svg.append(
+        f'<rect x="0.5" y="{CARD_TOP + 0.5}" '
+        f'width="{card_width - 1}" height="{card_height - 1}" '
+        f'rx="6" fill="#FFFFFF" stroke="#D0D7DE"/>'
+    )
+
+    # Month labels inside card above grid
+    month_y = CARD_TOP + CARD_PADDING_TOP + 11
     for week_index, week in enumerate(weeks):
-
         month_start = None
-
         for day in week["days"]:
             if day["date"].endswith("-01"):
                 month_start = day
                 break
 
         if month_start:
-            month_name = month_start["date"][5:7]
-            month_text = calendar.month_abbr[
-                int(month_name)
-            ]
-
-            x = LEFT_MARGIN + week_index * STEP
+            month_num = int(month_start["date"][5:7])
+            month_text = calendar.month_abbr[month_num]
+            x = GRID_LEFT + week_index * STEP
 
             svg.append(
-                f'<text x="{x}" y="46" '
-                f'class="month">'
+                f'<text x="{x}" y="{month_y}" class="label">'
                 f'{month_text}'
                 f'</text>'
             )
 
-    # Weekday labels
+    # Weekday labels (Mon, Wed, Fri)
     for weekday, label in WEEKDAY_LABELS.items():
-
-        y = TOP_MARGIN + weekday * STEP + 8
-
+        y = GRID_TOP + weekday * STEP + 9
         svg.append(
-            f'<text x="{HEADER_X}" y="{y}" '
-            f'class="weekday">'
+            f'<text x="{CARD_PADDING_X}" y="{y}" class="label">'
             f'{label}'
             f'</text>'
         )
 
     # Contribution squares
     for week_index, week in enumerate(weeks):
-
-        x = LEFT_MARGIN + week_index * STEP
+        x = GRID_LEFT + week_index * STEP
 
         for day in week["days"]:
-
             weekday = int(day["weekday"])
-
-            y = TOP_MARGIN + weekday * STEP
-
-            color = day["color"]
-
-            # Basic validation before adding the API color to SVG.
-            if not (
-                isinstance(color, str)
-                and len(color) == 7
-                and color.startswith("#")
-                and all(
-                    char in "0123456789abcdefABCDEF"
-                    for char in color[1:]
-                )
-            ):
-                color = "#EBEDF0"
+            y = GRID_TOP + weekday * STEP
+            color = resolve_light_color(day)
 
             count = int(day["count"])
             date = html.escape(day["date"])
-
-            tooltip = (
-                f"{count} contributions on {date}"
-            )
+            tooltip = f"{count} contributions on {date}"
 
             svg.append(
-                f'<rect '
-                f'x="{x}" '
-                f'y="{y}" '
-                f'width="{CELL_SIZE}" '
-                f'height="{CELL_SIZE}" '
-                f'class="cell" '
-                f'fill="{color}">'
+                f'<rect x="{x}" y="{y}" '
+                f'width="{CELL_SIZE}" height="{CELL_SIZE}" '
+                f'class="cell" fill="{color}">'
                 f'<title>{html.escape(tooltip)}</title>'
                 f'</rect>'
             )
 
+    # Footer legend on bottom-right: "Less [5 boxes] More"
+    footer_y = GRID_TOP + grid_height + 20
+    legend_right = GRID_LEFT + grid_width
+    more_x = legend_right - 29
+    svg.append(
+        f'<text x="{more_x}" y="{footer_y}" class="footer-text">'
+        f'More'
+        f'</text>'
+    )
+
+    boxes_total_width = 5 * CELL_SIZE + 4 * CELL_GAP
+    boxes_start_x = more_x - 6 - boxes_total_width
+    box_y = footer_y - 9
+
+    for idx, swatch_color in enumerate(GITHUB_LIGHT_COLORS):
+        bx = boxes_start_x + idx * STEP
+        svg.append(
+            f'<rect x="{bx}" y="{box_y}" '
+            f'width="{CELL_SIZE}" height="{CELL_SIZE}" '
+            f'class="cell" fill="{swatch_color}"/>'
+        )
+
+    less_x = boxes_start_x - 32
+    svg.append(
+        f'<text x="{less_x}" y="{footer_y}" class="footer-text">'
+        f'Less'
+        f'</text>'
+    )
+
     svg.append("</svg>")
 
-    OUTPUT_PATH.write_text(
-        "\n".join(svg),
-        encoding="utf-8",
-    )
+    OUTPUT_PATH.write_text("\n".join(svg), encoding="utf-8")
 
     print("----------------------------------")
     print("Heatmap generated successfully!")
