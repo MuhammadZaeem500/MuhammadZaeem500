@@ -131,19 +131,19 @@ def render_heatmap():
 
         .header {
             fill: #1F2328;
-            font-size: 16px;
+            font-size: 14px;
             font-weight: 400;
         }
 
         .label {
             fill: #1F2328;
-            font-size: 12px;
+            font-size: 10px;
             font-weight: 400;
         }
 
         .footer-text {
             fill: #656D76;
-            font-size: 12px;
+            font-size: 10px;
             font-weight: 400;
         }
 
@@ -224,7 +224,7 @@ def render_heatmap():
     # Footer legend on bottom-right: "Less [5 boxes] More"
     footer_y = GRID_TOP + grid_height + 20
     legend_right = GRID_LEFT + grid_width
-    more_x = legend_right - 29
+    more_x = legend_right - 25
     svg.append(
         f'<text x="{more_x}" y="{footer_y}" class="footer-text">'
         f'More'
@@ -233,7 +233,7 @@ def render_heatmap():
 
     boxes_total_width = 5 * CELL_SIZE + 4 * CELL_GAP
     boxes_start_x = more_x - 6 - boxes_total_width
-    box_y = footer_y - 9
+    box_y = footer_y - 8
 
     for idx, swatch_color in enumerate(GITHUB_LIGHT_COLORS):
         bx = boxes_start_x + idx * STEP
@@ -243,7 +243,7 @@ def render_heatmap():
             f'class="cell" fill="{swatch_color}"/>'
         )
 
-    less_x = boxes_start_x - 32
+    less_x = boxes_start_x - 28
     svg.append(
         f'<text x="{less_x}" y="{footer_y}" class="footer-text">'
         f'Less'

@@ -14,19 +14,19 @@
 
         .header {
             fill: #1F2328;
-            font-size: 16px;
+            font-size: 14px;
             font-weight: 400;
         }
 
         .label {
             fill: #1F2328;
-            font-size: 12px;
+            font-size: 10px;
             font-weight: 400;
         }
 
         .footer-text {
             fill: #656D76;
-            font-size: 12px;
+            font-size: 10px;
             font-weight: 400;
         }
 
@@ -421,11 +421,11 @@
 <rect x="715" y="127" width="10" height="10" class="cell" fill="#216E39"><title>31 contributions on 2026-12-04</title></rect>
 <rect x="715" y="140" width="10" height="10" class="cell" fill="#216E39"><title>40 contributions on 2026-12-05</title></rect>
 <rect x="728" y="62" width="10" height="10" class="cell" fill="#30A14E"><title>25 contributions on 2026-12-06</title></rect>
-<text x="709" y="170" class="footer-text">More</text>
-<rect x="641" y="161" width="10" height="10" class="cell" fill="#EBEDF0"/>
-<rect x="654" y="161" width="10" height="10" class="cell" fill="#9BE9A8"/>
-<rect x="667" y="161" width="10" height="10" class="cell" fill="#40C463"/>
-<rect x="680" y="161" width="10" height="10" class="cell" fill="#30A14E"/>
-<rect x="693" y="161" width="10" height="10" class="cell" fill="#216E39"/>
-<text x="609" y="170" class="footer-text">Less</text>
+<text x="713" y="170" class="footer-text">More</text>
+<rect x="645" y="162" width="10" height="10" class="cell" fill="#EBEDF0"/>
+<rect x="658" y="162" width="10" height="10" class="cell" fill="#9BE9A8"/>
+<rect x="671" y="162" width="10" height="10" class="cell" fill="#40C463"/>
+<rect x="684" y="162" width="10" height="10" class="cell" fill="#30A14E"/>
+<rect x="697" y="162" width="10" height="10" class="cell" fill="#216E39"/>
+<text x="617" y="170" class="footer-text">Less</text>
 </svg>
