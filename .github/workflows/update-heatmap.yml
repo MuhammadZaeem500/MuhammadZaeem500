@@ -7,6 +7,10 @@ on:
   push:
     branches: [main]
 
+concurrency:
+  group: update-heatmap
+  cancel-in-progress: false
+
 permissions:
   contents: write
 
