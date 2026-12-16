@@ -192,7 +192,7 @@ I’m a passionate Web Developer who creates fast, responsive, and modern websit
       <td><strong>BookShelf</strong></td>
       <td>Letterboxd-inspired social book discovery and tracking platform with custom reading shelves, multi-mode search, ratings, reviews, and friend activity feeds.</td>
       <td>Next.js, TypeScript, Tailwind CSS, NestJS, Prisma, PostgreSQL</td>
-      <td><a href="https://www.booksshelf.me/">Live</a>&nbsp;·&nbsp;<a href="https://github.com/MuhammadZaeem500/book-shelf">Code</a></td>
+      <td><a href="https://www.booksshelf.me/">Live</a>&nbsp;·&nbsp;<a href="https://github.com/MuhammadZaeem500/BookShelf">Code</a></td>
     </tr>
     <tr>
       <td><strong>Ethan Suero</strong></td>
