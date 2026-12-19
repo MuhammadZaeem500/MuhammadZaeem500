@@ -1,11 +1,16 @@
 import calendar
 import html
 import json
+import re
 from pathlib import Path
 
 
 JSON_PATH = Path("data/contributions.json")
 OUTPUT_PATH = Path("contrib-heatmap.svg")
+README_PATH = Path("README.md")
+
+START_MARKER = "<!-- CONTRIB_COUNT_START -->"
+END_MARKER = "<!-- CONTRIB_COUNT_END -->"
 
 CELL_SIZE = 10
 CELL_GAP = 3
@@ -70,8 +75,32 @@ def resolve_light_color(day):
     return GITHUB_LIGHT_COLORS[4]
 
 
-def render_heatmap():
+def sync_readme_contribution_count(total: int) -> bool:
+    if not README_PATH.exists():
+        return False
 
+    content = README_PATH.read_text(encoding="utf-8")
+    pattern = re.compile(
+        rf"({re.escape(START_MARKER)}).*?({re.escape(END_MARKER)})",
+        flags=re.DOTALL,
+    )
+    updated, count = pattern.subn(rf"\g<1>{total}\g<2>", content, count=1)
+    if count == 0:
+        print(
+            f"Warning: {START_MARKER} / {END_MARKER} "
+            f"not found in {README_PATH}."
+        )
+        return False
+
+    if updated != content:
+        README_PATH.write_text(updated, encoding="utf-8")
+        print(f"Updated README.md contribution count to {total}.")
+        return True
+
+    return False
+
+
+def render_heatmap():
     if not JSON_PATH.exists():
         raise FileNotFoundError(
             "Contributions JSON not found. "
@@ -253,6 +282,7 @@ def render_heatmap():
     svg.append("</svg>")
 
     OUTPUT_PATH.write_text("\n".join(svg), encoding="utf-8")
+    sync_readme_contribution_count(int(total))
 
     print("----------------------------------")
     print("Heatmap generated successfully!")
