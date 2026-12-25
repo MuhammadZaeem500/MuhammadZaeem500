@@ -2,10 +2,10 @@ name: Update Contribution Heatmap
 
 on:
   schedule:
-    - cron: "17 6 * * *"
+    - cron: "0 */2 * * *" # Safety net: runs every 2 hours
   workflow_dispatch: {}
-  push:
-    branches: [main]
+  repository_dispatch:
+    types: [refresh-heatmap]
 
 concurrency:
   group: update-heatmap
@@ -19,15 +19,26 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - run: pip install -r scripts/requirements.txt
-      - run: python scripts/fetch_contributions.py
+          cache: "pip"
+          cache-dependency-path: scripts/requirements.txt
+
+      - name: Install dependencies
+        run: pip install -r scripts/requirements.txt
+
+      - name: Fetch latest contributions
+        run: python scripts/fetch_contributions.py
         env:
           GH_TOKEN: ${{ secrets.GH_TOKEN }}
-      - run: python scripts/render_heatmap_svg.py
-      - uses: stefanzweifel/git-auto-commit-action@v5
+
+      - name: Render SVG and sync README count
+        run: python scripts/render_heatmap_svg.py
+
+      - name: Commit updated artifacts
+        uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "chore: refresh contribution graph [skip ci]"
           file_pattern: "data/contributions.json contrib-heatmap.svg README.md"
