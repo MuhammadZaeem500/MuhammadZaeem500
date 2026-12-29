@@ -168,7 +168,7 @@ I’m a passionate Web Developer who creates fast, responsive, and modern websit
       <td><strong>PulmoAI</strong></td>
       <td>AI-powered pulmonary disease advisory and electronic health record platform with role-based portals for patients, doctors, and admins.</td>
       <td>Next.js, React.js, TypeScript, Node.js, FastAPI, PostgreSQL</td>
-      <td><a href="https://pulmo-ai-ochre.vercel.app/">Live</a>&nbsp;·&nbsp;<a href="https://github.com/MuhammadZaeem500/pulmo-ai">Code</a></td>
+      <td><a href="https://www.pulmoai.live/">Live</a>&nbsp;·&nbsp;<a href="https://github.com/MuhammadZaeem500/pulmo-ai">Code</a></td>
     </tr>
     <tr>
       <td><strong>Cognitive Vault</strong></td>
