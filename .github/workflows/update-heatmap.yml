@@ -42,3 +42,11 @@ jobs:
         with:
           commit_message: "chore: refresh contribution graph [skip ci]"
           file_pattern: "data/contributions.json contrib-heatmap.svg README.md"
+          skip_push: true
+
+      - name: Push with rebase
+        run: |
+          if [ -n "$(git status --porcelain)" ] || [ "$(git rev-list --count origin/main..HEAD)" -gt 0 ]; then
+            git pull --rebase origin main || (git checkout --ours data/contributions.json contrib-heatmap.svg README.md && git add data/contributions.json contrib-heatmap.svg README.md && git rebase --continue)
+            git push origin main
+          fi
